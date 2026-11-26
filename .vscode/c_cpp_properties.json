@@ -1,0 +1,31 @@
+{
+    "configurations": [
+        {
+            "name": "Linux (g++)",
+
+            "includePath": [
+                "${workspaceFolder}/include",
+                "${workspaceFolder}/advanced/include",
+                "/usr/include/opencv4"
+            ],
+
+            "defines": [],
+
+            "compilerPath": "/usr/bin/g++",
+
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++17", // в CMakeLists.txt: CMAKE_CXX_STANDARD 17
+            "intelliSenseMode": "linux-gcc-x64",
+
+            "browse": {
+                "path": [
+                    "${workspaceFolder}/include",
+                    "${workspaceFolder}/advanced/include",
+                    "/usr/include/opencv4"
+                ],
+                "limitSymbolsToIncludedHeaders": true
+            }
+        }
+    ],
+    "version": 4
+}
